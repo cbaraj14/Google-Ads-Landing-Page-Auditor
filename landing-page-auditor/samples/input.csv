@@ -1,0 +1,4 @@
+# v1.3.1
+url,keyword,ad_headlines,ad_descriptions,html_path,lighthouse_json
+https://example.com/invoicing,invoicing software for small business,Invoicing Software for Small Business | Start Free Trial,Send invoices and track payments in one cloud app. Start a free trial.,aligned.html,
+https://example.com/general,invoicing software for small business,Invoicing Software for Small Business | Free Trial,Send invoices and track payments with a free trial. Start today.,mismatched.html,

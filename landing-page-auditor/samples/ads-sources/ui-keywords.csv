@@ -1,0 +1,7 @@
+Search keyword report
+"December 1, 2026 - December 14, 2026"
+Search keyword,Search keyword match type,Campaign,Ad group,Campaign ID,Ad group ID,Keyword ID,Final URL,Impr.,Quality Score,Landing page exp.,Ad relevance,Exp. CTR,Keyword status
+invoicing software for small business,Phrase match,Synthetic | Search,Invoicing,11,21,31,https://example.com/invoicing,300,6,Below average,Above average,Average,Enabled
+recurring billing software,Exact match,Synthetic | Search,Invoicing,11,21,32,,25,--,--,--,--,Enabled
+old keyword,Exact match,Synthetic | Search,Invoicing,11,21,33,,5,4,Average,Average,Average,Paused
+Total: Account,,,,,,,,330,,,,,

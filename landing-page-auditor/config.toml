@@ -1,0 +1,21 @@
+# v1.3.0
+# CONFIG: All scoring defaults are in scripts/audit.py; these are common overrides.
+model = "cross-encoder/ms-marco-MiniLM-L6-v2" # English query/passage relevance model.
+model_revision = "" # Set a model commit SHA to reproduce a particular model revision.
+model_device = "cpu" # CPU works on machines without a GPU.
+local_models_only = false # Set true once weights are cached for offline inference.
+semantic_floor = -12.0 # Heuristic logit lower anchor (widened in v1.3.0), not a Google threshold.
+semantic_ceiling = 10.0 # Heuristic logit upper anchor (widened in v1.3.0), not a probability.
+review_below = 60.0 # Flag internal scores below this value for review.
+lighthouse_runs = 3 # Use medians from repeated mobile lab runs.
+lighthouse_bin = "node_modules/.bin/lighthouse" # Installed locally with npm.
+
+[weights]
+keyword_page = 0.40 # Importance assigned to keyword-to-page semantic relevance.
+ad_page = 0.35 # Importance assigned to ad-to-page semantic relevance.
+technical = 0.25 # Importance assigned to technical lab quality.
+
+[technical_weights]
+performance = 0.65 # Performance category contribution to internal technical score.
+accessibility = 0.20 # Accessibility category contribution.
+best-practices = 0.15 # Best practices category contribution; SEO excluded.

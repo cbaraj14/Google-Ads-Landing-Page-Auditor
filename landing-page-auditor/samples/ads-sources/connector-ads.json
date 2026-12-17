@@ -1,0 +1,53 @@
+{
+ "count": 2,
+ "ads": [
+  {
+   "campaign_name": "Synthetic | Search",
+   "ad_group_name": "Invoicing",
+   "ad_id": "1001",
+   "final_urls": [
+    "https://example.com/invoicing"
+   ],
+   "headlines": [
+    {
+     "text": "Small Business Invoicing",
+     "pinned_field": "UNSPECIFIED"
+    },
+    {
+     "text": "Start Free Trial",
+     "pinned_field": "HEADLINE_1"
+    }
+   ],
+   "descriptions": [
+    {
+     "text": "Send invoices and get paid faster.",
+     "pinned_field": "UNSPECIFIED"
+    },
+    {
+     "text": "Free 14-day trial.",
+     "pinned_field": "UNSPECIFIED"
+    }
+   ],
+   "status": "ENABLED"
+  },
+  {
+   "campaign_name": "Synthetic | Search",
+   "ad_group_name": "Invoicing",
+   "ad_id": "1002",
+   "final_urls": [
+    "https://example.com/invoicing"
+   ],
+   "headlines": [
+    {
+     "text": "Paused Variant"
+    }
+   ],
+   "descriptions": [
+    {
+     "text": "Not audited by default."
+    }
+   ],
+   "status": "PAUSED"
+  }
+ ]
+}

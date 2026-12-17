@@ -1,0 +1,4 @@
+# v1.2.0
+snapshot_id,customer_id,campaign_id,window_start,window_end,currency,action_name,conversions,conversion_value,primary,outcome,value_type,attribution_window_days,tracking_verified,deduplicated
+fixture-15,1234567890,100,2026-11-17,2026-12-14,USD,Qualified lead,7,700,true,qualified_lead,assigned_value,30,true,true
+fixture-15,1234567890,100,2026-11-17,2026-12-14,USD,Form submission,22,220,false,form_submission,assigned_value,30,true,true

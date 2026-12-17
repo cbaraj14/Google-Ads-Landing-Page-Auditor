@@ -1,0 +1,5 @@
+# v1.3.1
+snapshot_id,captured_at_utc,account_date,account_timezone,currency,window_start,window_end,customer_id,campaign_id,ad_group_id,criterion_id,campaign_name,ad_group_name,keyword,match_type,keyword_final_urls,keyword_mobile_urls,quality_score,ad_relevance,landing_page_experience,expected_ctr,impressions,clicks,cost,conversions,conversion_value
+fixture-01,2026-12-01T12:00:00Z,2026-12-01,UTC,USD,2026-11-03,2026-11-30,1234567890,100,200,300,Synthetic Search,Synthetic Invoicing,invoicing software for small business,PHRASE,[],[],3,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1000,45,100,3,300
+fixture-08,2026-12-08T12:00:00Z,2026-12-08,UTC,USD,2026-11-10,2026-12-07,1234567890,100,200,300,Synthetic Search,Synthetic Invoicing,invoicing software for small business,PHRASE,[],[],5,ABOVE_AVERAGE,AVERAGE,AVERAGE,1000,65,100,5,500
+fixture-15,2026-12-15T12:00:00Z,2026-12-15,UTC,USD,2026-11-17,2026-12-14,1234567890,100,200,300,Synthetic Search,Synthetic Invoicing,invoicing software for small business,PHRASE,[],[],7,ABOVE_AVERAGE,ABOVE_AVERAGE,AVERAGE,1000,80,100,7,700

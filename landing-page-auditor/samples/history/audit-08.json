@@ -1,0 +1,46 @@
+{
+  "version": "1.1.0",
+  "fixture": true,
+  "created_utc": "2026-12-08T11:00:00Z",
+  "score_type": "uncalibrated_internal_audit",
+  "config": {
+    "model": "synthetic-fixture"
+  },
+  "dependencies": {
+    "fixture": true
+  },
+  "results": [
+    {
+      "id": "row-001",
+      "url": "https://example.com/invoicing?plan=starter",
+      "keyword": "invoicing software for small business",
+      "captured_at_utc": "2026-12-08T11:00:00Z",
+      "input_context": {
+        "customer_id": "1234567890",
+        "campaign_id": "100",
+        "ad_group_id": "200",
+        "criterion_id": "300",
+        "ad_id": "400",
+        "match_type": "PHRASE",
+        "ad_headlines": "Invoicing Software for Small Business | Start Free Trial",
+        "ad_descriptions": "Send invoices and track payments in one cloud app."
+      },
+      "status": "complete_internal_audit",
+      "page_source": "synthetic-fixture",
+      "page_sha256": "fixture-page-08",
+      "semantic": {
+        "keyword_page": {
+          "score": 65
+        },
+        "ad_page": {
+          "score": 70
+        }
+      },
+      "technical": {
+        "score": 75,
+        "version": "synthetic-fixture"
+      },
+      "overall_score": 69
+    }
+  ]
+}

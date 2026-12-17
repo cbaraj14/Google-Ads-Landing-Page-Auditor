@@ -1,0 +1,4 @@
+# v1.0.0
+# CONFIG: Runtime dependencies; model weights download separately on first semantic run.
+sentence-transformers>=5.1,<7
+playwright>=1.50,<2

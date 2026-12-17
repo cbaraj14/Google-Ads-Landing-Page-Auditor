@@ -1,0 +1,6 @@
+# v1.3.1
+snapshot_id,customer_id,campaign_id,window_start,window_end,currency,ad_group_id,criterion_id,search_term,impressions,clicks,cost,intent_label,review_status,review_evidence,ad_fit,page_fit
+fixture-15,1234567890,100,2026-11-17,2026-12-14,USD,200,300,invoicing software for small business,100,10,40,,,,,
+fixture-15,1234567890,100,2026-11-17,2026-12-14,USD,200,300,free invoice template,100,10,20,,,,,
+fixture-15,1234567890,100,2026-11-17,2026-12-14,USD,200,300,invoicing for freelancers,100,10,10,on_offer,reviewed,Synthetic review: appropriate service query; fixture ad and page describe payroll software instead.,fail,fail
+fixture-15,1234567890,100,2026-11-17,2026-12-14,USD,200,300,best accounting app,100,10,10,,,,,

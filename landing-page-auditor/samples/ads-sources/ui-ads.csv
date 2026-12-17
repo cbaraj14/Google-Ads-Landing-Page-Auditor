@@ -1,0 +1,5 @@
+Ad report
+"December 1, 2026 - December 14, 2026"
+Campaign,Ad group,Campaign ID,Ad group ID,Ad ID,Ad status,Final URL,Headline 1,Headline 2,Headline 3,Description 1,Description 2
+Synthetic | Search,Invoicing,11,21,1001,Enabled,https://example.com/invoicing,Small Business Invoicing,Start Free Trial,Automatic Payment Reminders,Send invoices and get paid faster.,Free 14-day trial.
+Total: Account,,,,,,,,,,,

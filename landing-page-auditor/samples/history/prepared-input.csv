@@ -1,0 +1,3 @@
+# v1.3.1
+url,keyword,ad_headlines,ad_descriptions,customer_id,campaign_id,ad_group_id,criterion_id,ad_id,match_type,mapping_note
+https://example.com/invoicing?plan=starter,invoicing software for small business,Invoicing Software for Small Business | Start Free Trial,Send invoices and track payments in one cloud app.,1234567890,100,200,300,400,PHRASE,ad final URL

@@ -1,0 +1,26 @@
+# v1.3.1
+# CONFIG: Synthetic business facts; replace every setting with verified client inputs.
+fixture = true # Marks demonstration output as synthetic.
+customer_id = "1234567890" # Google Ads customer ID without hyphens.
+campaign_id = "100" # Analyze one campaign and offer per invocation.
+offer = "Cloud invoicing software for small businesses" # What is actually sold.
+audience = "Small businesses that bill clients" # Intended buyer.
+primary_goal = "qualified_lead" # Business outcome for commercial comparisons.
+on_offer_phrases = ["invoicing software", "billing software"] # Explicit business-approved intent rules.
+off_offer_phrases = ["invoice template", "accounting jobs"] # Candidate unsuitable intents; still review before excluding.
+serviceable_locations = ["US", "GB"] # Country-only service coverage; empty means unknown.
+currency = "USD" # Same currency as the selected reporting window.
+campaign_cost = 100.0 # Independently verified full campaign cost, not inferred from keyword rows.
+full_campaign_cost_verified = true # Required for CPA / ROAS denominators.
+campaign_cost_window_start = "2026-11-17" # Inclusive reporting start matching exported data.
+campaign_cost_window_end = "2026-12-14" # Inclusive reporting end matching exported data.
+target_cpa = 10.0 # Desired cost per selected business outcome; optional.
+# target_roas = 3.0 # Optional target; evaluated only against actual revenue.
+
+reviewed_audit_urls = ["https://example.com/invoicing?plan=starter"] # Verified candidate destinations for low-score page hypotheses.
+reviewed_ad_ids = ["400"] # Ad assets reviewed against those destinations; not observed served combinations.
+
+[location_aliases]
+"2840" = "US" # Google country geo criterion ID mapped to a business coverage label.
+"2826" = "GB" # Same mapping vocabulary as serviceable_locations.
+"2356" = "IN" # Example unsupported country in synthetic physical-location data.

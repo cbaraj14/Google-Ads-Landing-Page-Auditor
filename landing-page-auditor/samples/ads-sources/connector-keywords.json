@@ -1,0 +1,6 @@
+[
+ {
+  "type": "text",
+  "text": "{\"date_range\": \"LAST_30_DAYS\", \"count\": 3, \"keywords\": [{\"keyword_text\": \"invoicing software for small business\", \"match_type\": \"PHRASE\", \"campaign_name\": \"Synthetic | Search\", \"ad_group_name\": \"Invoicing\", \"quality_score\": 6, \"clicks\": 12, \"impressions\": 300, \"cost\": 90.0, \"average_cpc\": 7.5, \"conversions\": 1.0}, {\"keyword_text\": \"online invoice app\", \"match_type\": \"BROAD\", \"campaign_name\": \"Synthetic | Search\", \"ad_group_name\": \"Invoicing\", \"quality_score\": null, \"clicks\": 2, \"impressions\": 40, \"cost\": 15.0, \"average_cpc\": 7.5, \"conversions\": 0.0}, {\"keyword_text\": \"orphan keyword\", \"match_type\": \"EXACT\", \"campaign_name\": \"Synthetic | Search\", \"ad_group_name\": \"No Ads Here\", \"quality_score\": 3, \"clicks\": 1, \"impressions\": 10, \"cost\": 4.0, \"average_cpc\": 4.0, \"conversions\": 0.0}]}"
+ }
+]
